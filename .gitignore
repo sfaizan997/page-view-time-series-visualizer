@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+line_plot.png
+bar_plot.png
+box_plot.png
